@@ -1,0 +1,8 @@
+sip.ringcentral.com
+voip.ringcentral.com
+media.ringcentral.com
+rc-mobile.ringcentral.com
+meetings.ringcentral.com
+rcvideo.ringcentral.com
+stun.l.google.com
+turn.ringcentral.com
